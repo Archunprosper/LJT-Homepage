@@ -11,6 +11,13 @@ I am a first-year Ph.D. candidate at HKUST NLP Group, advised by Professor Junxi
 
 My research focuses on natural language processing and machine learning. My research interests include LLM Reasoning and Reinforcement Learning, Hallucination in Vision-Language Models (VLM), and LLM Truthfulness and Interpretability.
 
+## Personal Details
+
+- **Name:** Junteng Liu
+- **Current Position:** First-year Ph.D. candidate at HKUST NLP Group
+- **Affiliation:** Hong Kong University of Science and Technology
+- **Advisor:** Professor Junxian He
+
 ## Academic Background
 
 - **Ph.D. in Computer Science**, Hong Kong University of Science and Technology, 2024 - Present
